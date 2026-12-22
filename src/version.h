@@ -31,9 +31,9 @@
 */
 #define VSCPL2DRV_RPI_BMI270_MAJOR_VERSION 2026
 #define VSCPL2DRV_RPI_BMI270_MINOR_VERSION 12
-#define VSCPL2DRV_RPI_BMI270_PATCH_VERSION 1
+#define VSCPL2DRV_RPI_BMI270_PATCH_VERSION 2
 
-#define VSCPL2DRV_RPI_BMI270_DISPLAY_VERSION "2026.12.1"
+#define VSCPL2DRV_RPI_BMI270_DISPLAY_VERSION "2026.12.2"
 
 #define VSCPL2DRV_RPI_BMI270_COPYRIGHT                                                                                 \
   "Copyright (C) 2000-2026 Ake Hedman and contributors, the VSCP project, "                                            \
